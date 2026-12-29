@@ -1,3 +1,4 @@
+import { initReview } from "./review-ui.mjs";
 import { demoWorkspace } from "./demo.mjs";
 import { normalizeWorkspace, MAX_IMPORT_BYTES } from "./validate.mjs";
 import { visibleEvents } from "./model.mjs";
@@ -11,6 +12,7 @@ const state = {
   projectId: "aurora", zoom: "overview", query: "", eventId: null, source: "sample"
 };
 const project = () => state.workspace.projects.find(item => item.id === state.projectId);
+const review = initReview(project);
 let conversationRoom = null;
 const make = (tag, name, value) => {
   const el = document.createElement(tag);
@@ -169,11 +171,13 @@ function render() {
   }
   const active=selected.events.find(item=>item.id===state.eventId)||null;
   showDetail(active);
+  review.refresh(active);
   renderIdeaMap();
   conversationRoom?.refresh();
 }
 function importWorkspace(raw,source) {
   const workspace=normalizeWorkspace(raw);
+  if (!review.replaceWorkspace()) return;
   state.workspace=workspace;
   state.projectId=workspace.projects.some(p=>p.id==="buildwise")?"buildwise":workspace.projects[0].id;
   state.eventId=null;

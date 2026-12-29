@@ -32,3 +32,7 @@
 2. Evidence confidence and provenance display, deduplication, revision-safe snapshots and explicit source-status tags.
 3. Least-privilege reader design, archive encryption/unlock/recovery, independent security review and mobile accessibility tests.
 4. BuildWise backend only after renewed owner authorization, not as part of this merge.
+
+## 2026-12-28 | Feature branch only
+
+Continuity review adds a local companion file and a reviewed handoff, documented in FEATURES.md. No backend or deployed change. npm run verify passed 38 tests. Synthetic Chrome checks passed. Signed-in Drive testing remains open.

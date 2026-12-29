@@ -5,6 +5,8 @@ import { dirname, join, resolve } from "node:path";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "../web");
 const allowed = new Map([
+  ["/src/review.mjs", ["src/review.mjs", "text/javascript; charset=utf-8"]],
+  ["/src/review-ui.mjs", ["src/review-ui.mjs", "text/javascript; charset=utf-8"]],
   ["/", ["index.html", "text/html; charset=utf-8"]],
   ["/atlas/", ["atlas/index.html", "text/html; charset=utf-8"]],
   ["/atlas/index.html", ["atlas/index.html", "text/html; charset=utf-8"]],
