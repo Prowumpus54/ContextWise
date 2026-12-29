@@ -32,3 +32,7 @@ ContextWise embeds the recovered read-only BuildWise Atlas at `/atlas/`, with a 
 The public view is a schematic; it does not show live operational telemetry or expose any BuildWise
 control endpoints. A local bridge opt-in is deliberately separate and not activated by the
 embedded view. See [Atlas integration and limitations](docs/ATLAS_INTEGRATION.md).
+
+## Continuity review preview
+
+Select a project and open Continuity review to annotate source events. Save the review JSON separately and restore it alongside the workspace on a later visit. Files are unencrypted. See [Features](docs/FEATURES.md) for format, exclusions and test coverage.

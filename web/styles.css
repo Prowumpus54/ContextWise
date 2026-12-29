@@ -63,3 +63,18 @@
 .atlas-open{color:#8bdcff;text-decoration:underline;font-size:.9rem}
 .atlas-frame{display:block;width:100%;height:min(74vh,760px);min-height:530px;border:1px solid #35536c;border-radius:12px;background:#03070d}
 @media(max-width:700px){.atlas-panel{padding:12px}.atlas-frame{height:620px;min-height:620px}}
+
+#continuity {overflow-wrap:anywhere;scroll-margin-top:24px}
+#continuity form, #continuity label {display:grid;gap:10px;min-width:0}
+#continuity form {gap:16px}
+#continuity :is(input:not([hidden]),select,textarea) {box-sizing:border-box;width:100%;min-width:0;background:#0b1527;color:#ecf4ff;border:1px solid #46607e;border-radius:9px;padding:11px;font:inherit}
+#continuity summary {cursor:pointer;color:#8fdedf}
+#continuity :focus-visible {outline:2px solid #81e8dc;outline-offset:3px}
+#continuity p {white-space:pre-wrap;color:#becfe3;line-height:1.5}
+.review-pair {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:14px}
+.review-actions {display:flex;flex-wrap:wrap;gap:10px}
+#continuity button:disabled {opacity:.55;cursor:default}
+#review-list {max-height:420px;overflow:auto}
+#review-list article {padding:14px 16px;margin:10px 0;background:#101f34;border-left:3px solid #69ddcb;border-radius:6px}
+#review-list article[data-muted] {border-color:#e6aa63}
+#review-list small {display:block;margin-top:8px;color:#adc3df}
